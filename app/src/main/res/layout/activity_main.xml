@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="20dp"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <TextView
+        android:id="@+id/title"
+        android:text="School SMS Gateway"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:textColor="@color/onPrimary"
+        android:background="@color/primary"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/txtInfo"
+        android:text="Server not running"
+        android:textSize="14sp"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="@drawable/card"
+        android:textColor="@color/onBackground"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="18dp">
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Start Server"
+            android:background="@drawable/btn_green"
+            android:textColor="@color/onPrimary"
+            />
+
+        <View android:layout_width="12dp" android:layout_height="1dp"/>
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Stop Server"
+            android:background="@drawable/btn_gray"
+            android:textColor="@color/onPrimary"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/footer"
+        android:text="Connect your PC to the same WiFi and visit the URL shown above"
+        android:textSize="12sp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/onBackground"/>
+</LinearLayout>
